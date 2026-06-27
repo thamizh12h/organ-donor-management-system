@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organ Tracking | Organ Transport System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <h2>Track Organ Transport</h2>
+    <ul>
+        {% for transport in transports %}
+            <li>Organ: {{ transport.organ_type }} - Status: {{ transport.transport_status }} - ETA: {{ transport.estimated_arrival }}</li>
+        {% endfor %}
+    </ul>
+
+    <a href="/logout">Logout</a>
+</body>
+</html>

@@ -1,0 +1,356 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, #ff9966, #ff5e62);
+    color: #fff;
+}
+
+/* Centered Forms */
+.container-box {
+    max-width: 400px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+    color: #333;
+}
+
+/* Buttons */
+.btn-custom {
+    background-color: #ff5e62;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-custom:hover {
+    background-color: #e63946;
+}
+
+/* Dashboard */
+.dashboard-container {
+    max-width: 800px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+    color: #333;
+}
+
+/* Table Styles */
+.table {
+    background-color: #fff;
+    color: #333;
+    border-radius: 5px;
+}
+
+th {
+    background-color: #ff5e62;
+    color: white;
+}
+/* General Styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: white;
+}
+
+/* Dashboard Box */
+.dashboard-box {
+    max-width: 500px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+    color: #333;
+}
+
+/* Custom Buttons */
+.btn-custom {
+    background-color: #2575fc;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-custom:hover {
+    background-color: #1e60d3;
+}
+
+/* Status Styling */
+.status {
+    font-weight: bold;
+    color: green;
+}
+
+/* General Styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, #ff9966, #ff5e62);
+    color: white;
+}
+
+/* Dashboard Box */
+.dashboard-box {
+    max-width: 800px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+    color: #333;
+}
+
+/* Table Styling */
+.table-hover tbody tr:hover {
+    background-color: #ffcccb;
+}
+
+.table-dark th {
+    background-color: #ff5e62 !important;
+    color: white;
+}
+
+/* Status Labels */
+.status-label {
+    font-weight: bold;
+    color: green;
+}
+
+/* Donation Form */
+.donation-form {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Custom Button */
+.btn-custom {
+    background-color: #ff5e62;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-custom:hover {
+    background-color: #e63946;
+}
+
+/* General Styles */
+body {
+    background-color: #f4f6f9;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Centered Container */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Dashboard Title */
+h2 {
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+p {
+    color: #666;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #e74c3c;
+    color: white;
+    font-weight: bold;
+}
+
+tr:hover {
+    background: #f8f9fa;
+}
+
+/* Status Styling */
+.status {
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* Buttons */
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.approve-btn {
+    background-color: #27ae60;
+    color: white;
+}
+
+.approve-btn:hover {
+    background-color: #218c54;
+}
+
+.reject-btn {
+    background-color: #c0392b;
+    color: white;
+}
+
+.reject-btn:hover {
+    background-color: #a93226;
+}
+
+/* Logout Button */
+.logout-btn {
+    display: inline-block;
+    width: 150px;
+    margin: 20px auto;
+    text-align: center;
+    background-color: #e74c3c;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background-color: #c0392b;
+}
+
+/* General Styles */
+body {
+    background-color: #f4f6f9;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Centered Container */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Dashboard Title */
+h2 {
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+p {
+    color: #666;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #e74c3c;
+    color: white;
+    font-weight: bold;
+}
+
+tr:hover {
+    background: #f8f9fa;
+}
+
+/* Status Styling */
+.status {
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* Buttons */
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.approve-btn {
+    background-color: #27ae60;
+    color: white;
+}
+
+.approve-btn:hover {
+    background-color: #218c54;
+}
+
+.reject-btn {
+    background-color: #c0392b;
+    color: white;
+}
+
+.reject-btn:hover {
+    background-color: #a93226;
+}
+
+/* Logout Button */
+.logout-btn {
+    display: inline-block;
+    width: 150px;
+    margin: 20px auto;
+    text-align: center;
+    background-color: #e74c3c;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background-color: #c0392b;
+}
